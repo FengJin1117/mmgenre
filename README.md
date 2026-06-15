@@ -143,13 +143,13 @@ MMGenre is released under the
 
 ## Citation
 
-The paper link and final citation will be added after publication.
+If you find MMGenre useful, please cite:
 
 ```bibtex
-@inproceedings{mmgenre2026,
-  title     = {MMGenre: Benchmarking Singing Voice Synthesis across Multiple Musical Genres},
-  booktitle = {Proceedings of Interspeech},
-  year      = {2026},
-  note      = {Author list and publication details to be added}
+@inproceedings{feng2026mmgenre,
+  title={MMGenre: A Benchmark for Diagnosing Multi-Genre Singing Voice Synthesis},
+  author={Feng, Wenhao and Tang, Yuxun and Shi, Jiatong and Jin, Qin},
+  booktitle={Proceedings of Interspeech 2026},
+  year={2026}
 }
 ```
