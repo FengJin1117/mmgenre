@@ -1,0 +1,83 @@
+{
+  "total_count": 3152,
+  "genre_count": 10,
+  "subgenre_count": 26,
+  "genres": {
+    "blues": {
+      "count": 247,
+      "subgenres": {
+        "delta-blues": 128,
+        "jump-blues": 119
+      }
+    },
+    "classical": {
+      "count": 266,
+      "subgenres": {
+        "art-song": 85,
+        "opera": 181
+      }
+    },
+    "country": {
+      "count": 317,
+      "subgenres": {
+        "bluegrass-country": 134,
+        "classic-country": 183
+      }
+    },
+    "electronic": {
+      "count": 287,
+      "subgenres": {
+        "house": 48,
+        "techno": 155,
+        "trance": 84
+      }
+    },
+    "jazz": {
+      "count": 264,
+      "subgenres": {
+        "bebop-jazz": 115,
+        "swing-jazz": 149
+      }
+    },
+    "pop": {
+      "count": 566,
+      "subgenres": {
+        "ballad-pop": 255,
+        "folk-pop": 203,
+        "synthpop": 108
+      }
+    },
+    "rap": {
+      "count": 246,
+      "subgenres": {
+        "east-coast-gangsta-rap": 92,
+        "old-skool-rap-pioneers": 64,
+        "reggaeton-latin-rap": 90
+      }
+    },
+    "rnb": {
+      "count": 407,
+      "subgenres": {
+        "motown-soul": 119,
+        "neo-soul": 95,
+        "new-jack-swing": 193
+      }
+    },
+    "rock": {
+      "count": 309,
+      "subgenres": {
+        "alternative-rock": 125,
+        "heavy-metal": 59,
+        "punk-rock": 125
+      }
+    },
+    "world": {
+      "count": 243,
+      "subgenres": {
+        "africa": 53,
+        "arab": 105,
+        "india": 85
+      }
+    }
+  }
+}
