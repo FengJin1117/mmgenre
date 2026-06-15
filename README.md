@@ -137,8 +137,9 @@ the `delta-blues` subgenre.
 ## License
 
 MMGenre is released under the
-[Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/)
-(CC BY-NC 4.0). See [`LICENSE`](LICENSE).
+[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)
+(CC BY 4.0). Commercial use is permitted with attribution. See
+[`LICENSE`](LICENSE).
 
 ## Citation
 
@@ -152,4 +153,3 @@ The paper link and final citation will be added after publication.
   note      = {Author list and publication details to be added}
 }
 ```
-
