@@ -39,7 +39,9 @@ subgenres. The names and counts below are derived directly from the score IDs.
 The machine-readable hierarchy is available at
 [`data/genre_taxonomy.json`](data/genre_taxonomy.json).
 
-![MMGenre genre and subgenre taxonomy](assets/genre-subgenre-sunburst.png)
+<div align="center">
+  <img src="assets/genre-subgenre-sunburst.png" width="66%" alt="MMGenre genre and subgenre taxonomy">
+</div>
 
 
 ## QuickStart
