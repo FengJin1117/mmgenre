@@ -1,14 +1,22 @@
-# MMGenre: Benchmarking Singing Voice Synthesis across Multiple Musical Genres
+<div align="center">
+
+# MMGenre
+
+**Benchmarking Singing Voice Synthesis across Multiple Musical Genres**
+
+<a href="https://arxiv.org/abs/2607.06986"><img src="https://img.shields.io/badge/arXiv-2607.06986-b31b1b.svg" alt="arXiv"></a>
+<a href="https://huggingface.co/datasets/Leaky-ReLU/MMGenre"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-yellow" alt="HuggingFace Dataset"></a>
+<a href="https://fengjin1117.github.io/mmgenre-web/"><img src="https://img.shields.io/badge/🌐%20Project-Page-blue" alt="Project Page"></a>
+<a href="https://github.com/FengJin1117/mmgenre"><img src="https://img.shields.io/badge/GitHub-Code-blue" alt="GitHub Code"></a>
+<a href="https://github.com/FengJin1117/mmgenre/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-green" alt="License"></a>
+
+</div>
 
 MMGenre is a diagnostic benchmark for studying how singing voice synthesis
 (SVS) systems behave across diverse musical genres. This repository provides
 the benchmark's symbolic music scores, genre taxonomy, loading utilities, and
 analysis examples. It contains no audio.
 
-[Project Homepage](https://fengjin1117.github.io/mmgenre-web/) ·
-[Hugging Face Dataset](https://huggingface.co/datasets/Leaky-ReLU/MMGenre)
-
-![MMGenre genre and subgenre taxonomy](assets/genre-subgenre-sunburst.png)
 
 ## Dataset Statistics
 
@@ -30,6 +38,9 @@ subgenres. The names and counts below are derived directly from the score IDs.
 
 The machine-readable hierarchy is available at
 [`data/genre_taxonomy.json`](data/genre_taxonomy.json).
+
+![MMGenre genre and subgenre taxonomy](assets/genre-subgenre-sunburst.png)
+
 
 ## QuickStart
 
